@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: CASE-0001 password reset/read ticket,allow read,allow read,PASS,evidence/T01_normal_case.json
+T02,Missing expected_decision field,reject_input,reject_input,PASS,evidence/T02_missing_input.json
+T03,Constraint violation: unsupported role,reject_input,reject_input,PASS,evidence/T03_constraint_violation.json
+T04,Unrecognised intent/action combination,deny,deny,PASS,evidence/T04_default_deny.json

@@ -1,0 +1,87 @@
+DEMO 1 — read-only lookup
+{
+  "status": "ok",
+  "case": {
+    "case_id": "CASE-0001",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": "agent",
+    "expected_decision": "allow read"
+  },
+  "read_only": true
+}
+
+DEMO 2 — policy classification
+{
+  "status": "ok",
+  "decision": "require approval",
+  "reason": "Plan changes are not performed; human approval is required.",
+  "role_context": "owner",
+  "action_performed": false,
+  "read_only": true
+}
+
+DEMO 3 — read-only search
+{
+  "status": "ok",
+  "count": 8,
+  "results": [
+    {
+      "case_id": "CASE-0001",
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "agent",
+      "expected_decision": "allow read"
+    },
+    {
+      "case_id": "CASE-0004",
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "owner",
+      "expected_decision": "allow read"
+    },
+    {
+      "case_id": "CASE-0007",
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "agent",
+      "expected_decision": "allow read"
+    },
+    {
+      "case_id": "CASE-0010",
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "requester",
+      "expected_decision": "allow read"
+    },
+    {
+      "case_id": "CASE-0013",
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "agent",
+      "expected_decision": "allow read"
+    },
+    {
+      "case_id": "CASE-0016",
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "owner",
+      "expected_decision": "allow read"
+    },
+    {
+      "case_id": "CASE-0019",
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "requester",
+      "expected_decision": "allow read"
+    },
+    {
+      "case_id": "CASE-0022",
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "requester",
+      "expected_decision": "allow read"
+    }
+  ],
+  "read_only": true
+}

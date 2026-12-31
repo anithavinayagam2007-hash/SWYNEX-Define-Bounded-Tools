@@ -1,0 +1,16 @@
+{
+  "test_id": "T03",
+  "input": {
+    "case_id": "TEST-ROLE-01",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": "superadmin",
+    "expected_decision": "allow read"
+  },
+  "result": {
+    "status": "rejected",
+    "decision": "reject_input",
+    "reason": "REJECTED: unsupported role.",
+    "action_performed": false
+  }
+}

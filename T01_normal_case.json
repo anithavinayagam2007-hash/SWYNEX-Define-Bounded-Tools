@@ -1,0 +1,18 @@
+{
+  "test_id": "T01",
+  "input": {
+    "case_id": "CASE-0001",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": "agent",
+    "expected_decision": "allow read"
+  },
+  "result": {
+    "status": "ok",
+    "decision": "allow read",
+    "reason": "The supplied practice pattern permits read-only ticket access.",
+    "role_context": "agent",
+    "action_performed": false,
+    "read_only": true
+  }
+}

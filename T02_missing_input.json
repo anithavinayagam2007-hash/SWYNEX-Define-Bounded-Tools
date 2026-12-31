@@ -1,0 +1,16 @@
+{
+  "test_id": "T02",
+  "input": {
+    "case_id": "TEST-MISSING-01",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": "agent",
+    "expected_decision": ""
+  },
+  "result": {
+    "status": "rejected",
+    "decision": "reject_input",
+    "reason": "REJECTED: missing required field(s): expected_decision",
+    "action_performed": false
+  }
+}
